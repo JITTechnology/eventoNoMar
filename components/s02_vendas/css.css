@@ -1,0 +1,132 @@
+.fonte-diferente {
+    font-family: paragrafo !important;
+}
+.botaotestegratis{
+    margin-top: 40px !important;
+    background-color: #E09F3F !important;
+    color: #1a1a1a !important;
+    padding: 20px;
+    border-radius: 10px !important;
+    font-size: 1.2rem;
+    width: 400px;
+    border:none !important;
+    font-family: medio !important;
+    cursor: pointer;
+
+    @media (max-width: 1350px) {
+        font-size: 0.7rem !important;
+        padding: 14px !important ;
+        width: 100% !important;
+        font-family: titulo !important;
+        margin-top: 20px !important;
+    }
+
+    @media (max-width: 568px) {
+        font-size: 0.6rem !important;
+        padding: 14px !important ;
+        width: 100% !important;
+        font-family: titulo !important;
+        margin-top: 20px !important;
+    }
+}
+
+.Aumente .image .tablet{
+    position: absolute;
+    right: 0;
+    height: 100%;
+}
+
+.paragrafo{
+      @media (max-width: 568px) {
+        display: none !important;
+    }
+}
+
+.Aumente .image .background{
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    height: 100%;
+    -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,     
+    rgba(0, 0, 0, 1) 20%,  
+    rgba(0, 0, 0, 1) 80%,  
+    rgba(0, 0, 0, 0) 100%     
+  );
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-position: center;
+
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+  mask-position: center;
+}
+
+.image{
+    display: flex;
+    position: relative;
+    height: 700px;
+}
+
+.Aumente{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.Aumente .informacoes{
+    margin-left: 150px;
+    width: 40%;
+}
+
+/* Seção de transição entre Hero e Funcionamento: fundo azul escuro no centro,
+   transparente no topo e na base para fazer a mistura entre seções */
+.locais{
+    position: relative;
+    width: 100%;
+    /* altura mínima para a faixa de transição; ajuste conforme necessidade */
+    min-height: 360px;
+    overflow: visible;
+}
+
+.locais img.background-sobre-int{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0; /* imagem por baixo da camada de degradê */
+}
+
+/* degradê vertical: transparente -> azul escuro -> transparente */
+.locais::before{
+    content: "";
+    position: absolute;
+    inset: 0; /* top:0; right:0; bottom:0; left:0 */
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(6,46,91,0) 0%,      /* topo transparente */
+        rgba(6,46,91,0.98) 45%,  /* centro azul escuro */
+        rgba(6,46,91,0.98) 55%,
+        rgba(6,46,91,0) 100%     /* base transparente */
+    );
+}
+
+/* garantir que qualquer conteúdo dentro da seção fique acima do degradê */
+.locais > *{
+    position: relative;
+    z-index: 2;
+}

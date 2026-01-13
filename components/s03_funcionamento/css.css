@@ -1,0 +1,83 @@
+.fonte-diferente {
+    font-family: paragrafo !important;
+}
+
+.fonte-diferente2 {
+    font-family: paragrafo !important;
+    font-size: 1.3rem;
+}
+
+.botaotestegratis{
+    margin-top: 40px !important;
+    background-color: #E09F3F !important;
+    color: #1a1a1a !important;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    width: 400px;
+    border:none !important;
+    font-family: titulo;
+    cursor: pointer;
+}
+
+.funcionamento .image{
+    height: 600px;
+    width: auto;
+
+    @media (max-width: 1350px) {
+        height: 450px ;
+    }
+
+    @media (max-width: 568px) {
+        height: 270px !important;
+    }
+
+    @media (max-width: 970px) {
+        height: 350px;
+    }
+}
+
+.funcionamento{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    margin-top: 300px;
+
+    @media (max-width: 1350px) {
+        margin-top:140px
+    }
+
+    @media (max-width: 970px) {
+        flex-direction: column-reverse;
+        padding: 30px;
+        margin-top: 40px;
+    }
+}
+
+.funcionamento .informacoes{
+    margin-right: 0px;
+
+     @media (max-width: 568px) {
+        align-items: center;
+        justify-content: center;
+        
+    }
+}
+
+.beneficios{
+       @media (max-width: 568px) {
+        padding-inline-start: 20px;
+    } 
+}
+
+.funcionamento-titulo{
+    margin-bottom: 20px !important;
+    margin-top: 20px !important;
+}
+
+.botao-funcionamento{
+    margin-top: 10px !important;
+}

@@ -1,0 +1,615 @@
+/*
+Theme Name: EVENTONOMAR
+Theme URI: https://github.com/seuusuario/EVENTONOMAR
+Author: Seu Nome
+Author URI: https://seusite.com/
+Description: Tema personalizado para o evento EVENTONOMAR.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: eventonomar
+Tags: custom, responsive, bootstrap
+*/
+
+
+@font-face {
+  font-family: titulo; 
+  src: url(assets/fonts/Poppins-Bold.ttf); 
+}
+
+@font-face {
+  font-family: paragrafo; 
+  src: url(assets/fonts/Poppins-Regular.ttf); 
+}
+
+@font-face {
+  font-family: fino; 
+  src: url(assets/fonts/Poppins-Thin.ttf); 
+}
+
+@font-face {
+  font-family: medio; 
+  src: url(assets/fonts/Poppins-Medium.ttf); 
+}
+
+@font-face {
+  font-family: decorativa; 
+  src: url(assets/fonts/ProtestGuerrilla-Regular.ttf); 
+}
+
+h1 {
+  font-family: titulo !important;
+  font-size: 3rem !important;
+
+  @media (max-width: 568px) {
+    font-size: 1.7rem !important;
+    padding: 0px !important;
+    margin: 0px !important;
+    margin-top: 50px !important;
+    line-height: 1.05;
+  }
+}
+
+
+p, li {
+  font-family: paragrafo !important;
+}
+
+.home {
+	margin: 0px !important;
+}
+
+@font-face {
+  font-family: titulo; 
+  src: url(assets/fonts/Poppins-Bold.ttf); 
+}
+
+@font-face {
+  font-family: paragrafo; 
+  src: url(assets/fonts/Poppins-Regular.ttf); 
+}
+
+@font-face {
+  font-family: fino; 
+  src: url(assets/fonts/Poppins-Thin.ttf); 
+}
+
+@font-face {
+  font-family: medio; 
+  src: url(assets/fonts/Poppins-Medium.ttf); 
+}
+
+@font-face {
+  font-family: decorativa; 
+  src: url(assets/fonts/ProtestGuerrilla-Regular.ttf); 
+}
+
+body {
+    padding-top: 0!important;
+	scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: decorativa; 
+  src: url(assets/fonts/ProtestGuerrilla-Regular.ttf); 
+}
+
+.fonte-diferente {
+    font-family: paragrafo !important;
+}
+.botaotestegratis{
+    margin-top: 40px !important;
+    background-color: #E09F3F !important;
+    color: #1a1a1a !important;
+    padding: 20px;
+    border-radius: 10px !important;
+    font-size: 1.2rem;
+    width: 400px;
+    font-family: medio !important;
+    cursor: pointer;
+	border:none;
+
+    @media (max-width: 1350px) {
+        font-size: 0.7rem !important;
+        padding: 14px !important ;
+        width: 100% !important;
+        font-family: titulo !important;
+        margin-top: 20px !important;
+    }
+
+    @media (max-width: 568px) {
+        font-size: 0.6rem !important;
+        padding: 8px !important ;
+        width: 100% !important;
+        font-family: titulo !important;
+        margin-top: 20px !important;
+    }
+}
+
+.Aumente .image .tablet{
+    position: absolute;
+    right: 0;
+    height: 100%;
+}
+
+.paragrafo{
+      @media (max-width: 568px) {
+        display: none !important;
+    }
+}
+
+.Aumente .image .background{
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    height: 100%;
+    -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,     
+    rgba(0, 0, 0, 1) 20%,  
+    rgba(0, 0, 0, 1) 80%,  
+    rgba(0, 0, 0, 0) 100%     
+  );
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-position: center;
+
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%;
+  mask-position: center;
+}
+
+.image{
+    display: flex;
+    position: relative;
+    height: 700px;
+}
+
+.Aumente{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.Aumente .informacoes{
+    margin-left: 150px;
+    width: 40%;
+}
+
+/* Seção de transição entre Hero e Funcionamento: fundo azul escuro no centro,
+   transparente no topo e na base para fazer a mistura entre seções */
+.locais{
+    position: relative;
+    width: 100%;
+    /* altura mínima para a faixa de transição; ajuste conforme necessidade */
+    min-height: 360px;
+    overflow: visible;
+	display:flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	@media (max-width: 580px) {
+        overflow:hidden;
+    }
+}
+
+.locais img.background-sobre-int{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0; /* imagem por baixo da camada de degradê */
+}
+
+/* degradê vertical: transparente -> azul escuro -> transparente */
+.locais::before{
+    content: "";
+    position: absolute;
+    inset: 0; /* top:0; right:0; bottom:0; left:0 */
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,   /* topo transparente */
+        #000e1f 0%,
+		#000e1f 50%,
+        #000e1f 100%      /* base transparente */
+    );
+}
+
+/* garantir que qualquer conteúdo dentro da seção fique acima do degradê */
+.locais > *{
+    position: relative;
+    z-index: 2;
+}
+
+.hero {
+	background: linear-gradient(
+        to bottom,
+        rgba(6, 46, 91, 0) 0%,      /* topo transparente */
+        rgba(6, 46, 91, 0) 30%,  /* centro azul escuro */
+        #2448dac7 50%,
+        #000e1ffa 100%     /* base transparente */
+    );
+	position: relative;
+	color: rgb(0, 0, 0);
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	/* Add standard mask properties for compatibility (alongside -webkit- ones) */
+	mask-position: center;
+	@media (max-width:568px) {
+		height: 60% !important;
+	}
+	@media (max-width:970px) {
+		height: 80%;
+	}
+}
+
+/* Top gradient: dark blue -> transparent (appears at top of .hero) */
+.hero::before{
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 35%; /* adjust how tall the gradient band should be */
+	background: linear-gradient(to bottom, #00126dec 10%, #2448dad0 40%,#2448da00 100%);
+	pointer-events: none;
+	z-index: 2;
+	transition: opacity 250ms ease;
+}
+
+/* Ensure hero content sits above the gradient (most content is inside children) */
+.hero > *{
+	position: relative;
+	z-index: 3;
+}
+
+.hero .informacoes .logo {
+	height: 40px;
+	@media (max-width:1350px) {
+		height: 25px;
+	}
+	@media (max-width:568px) {
+		margin-top: 150px !important;
+		height: 20px;
+	}
+}
+
+.hero .informacoes .subtitulo {
+	color: mintcream;
+	width: fit-content;
+	padding: 10px;
+}
+
+.hero .informacoes {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+
+	
+	
+	@media (max-width:568px) {
+		padding: 40px;
+	}
+}
+
+.titulo {
+	color: rgb(47, 48, 47);
+	@media (max-width:1350px) {
+		font-size: 2rem;
+	}
+	@media (max-width:970px) {
+		font-size: 1.7rem !important;
+		padding: 0px !important;
+		margin: 0px !important;
+		margin-top: 50px !important;
+		line-height: 1.05;
+	}
+}
+
+
+.descricao {
+	margin: 0px;
+	color: rgb(27, 27, 27);
+	@media (max-width:1350px) {
+		font-size: 0.7rem;
+	}
+	@media (max-width:970px) {
+		margin-top: 5px !important;
+		font-size: 0.6rem !important;
+		text-align: justify;
+	}
+}
+
+.destaque {
+	color: #E09F3F;
+}
+
+.hero .informacoes .botao {
+	height: 90px;
+	margin-top: 20px;
+}
+
+.hero .background {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	z-index: 1;
+	opacity: 0.5;
+	@media (max-width:568px) {
+		z-index: 0;
+		left: -70%;
+	}
+}
+
+.fonte-diferente {
+	font-family: paragrafo !important;
+}
+
+
+.Aumente .image .tablet {
+	position: absolute;
+	right: 0;
+	height: 100%;
+}
+
+.paragrafo {
+	@media (max-width:568px) {
+		display: none !important;
+	}
+}
+
+.Aumente .image .background {
+	position: absolute;
+	z-index: -1;
+	right: 0;
+	height: 100%;
+	-webkit-mask-image: linear-gradient( to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 20%, rgba(0,0,0,1) 80%, rgba(0,0,0,0) 100% );
+	-webkit-mask-repeat: no-repeat;
+	-webkit-mask-size: 100% 100%;
+	-webkit-mask-position: center;
+	mask-image: linear-gradient( to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 20%, rgba(0,0,0,1) 80%, rgba(0,0,0,0) 100% );
+	mask-repeat: no-repeat;
+	mask-size: 100% 100%;
+	mask-position: center;
+}
+
+.image {
+	display: flex;
+	position: relative;
+	height: 700px;
+}
+
+.Aumente {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	margin-top: 100px;
+}
+
+.Aumente .informacoes {
+	margin-left: 150px;
+	width: 40%;
+}
+
+.fonte-diferente {
+	font-family: paragrafo !important;
+}
+
+.fonte-diferente2 {
+	font-family: paragrafo !important;
+	font-size: 1.3rem;
+}
+
+.botaotestegratis {
+	background-color: #132674 !important;
+	color: #ffffff !important;
+	padding: 10px;
+    padding-right: 40px;
+    padding-left: 40px;
+	border-radius: 30px;
+	font-size: 1.2rem;
+    width: auto;
+	font-family: titulo;
+	cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.botaotestegratis:hover {
+    background-color: #f8f8f8 !important;
+    color: #132674 !important;
+    transition: 0.3s;
+}
+
+.botaotestegratis:hover .IconeBotao{
+    transition: 0.3s;
+	filter: none !important;
+
+}
+
+.funcionamento .image {
+	height: 600px;
+	width: auto;
+	@media (max-width:1350px) {
+		height: 450px;
+	}
+	@media (max-width:568px) {
+		height: 270px !important;
+	}
+	@media (max-width:970px) {
+		height: 350px;
+	}
+}
+
+.funcionamento {
+	display: flex;
+	align-items: center;
+	flex-direction: column-reverse;
+	justify-content: center;
+	padding-top: 90px;
+	padding-bottom: 90px;
+	position: relative;
+	width: 100%;
+}
+
+.logo-sobre{
+	height: 100px;
+	@media (max-width: 580px) {
+        height:50px;
+    }
+}
+
+.background-sobre{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+	z-index: -1;
+    object-fit: cover;
+}
+
+.funcionamento .informacoes {
+	margin-right: 0px;
+	@media (max-width:568px) {
+		align-items: center;
+		justify-content: center;
+	}
+}
+
+.beneficios {
+	@media (max-width:568px) {
+		padding-inline-start: 20px;
+	}
+}
+
+.funcionamento-titulo {
+	margin-bottom: 20px !important;
+	margin-top: 20px !important;
+	text-align: center;
+	
+}
+
+.botao-funcionamento {
+	margin-top: 10px !important;
+}
+
+.depoimento {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	text-align: center;
+	margin-top: 150px;
+	@media (max-width:1530px) {
+		margin-top: 100px;
+	}
+	@media (max-width:568px) {
+		padding: 30px;
+		margin-top: 10px;
+	}
+}
+
+.final {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: row-reverse;
+	background-color: #1B1A20;
+	margin-top: 200px;
+	padding: 100px;
+	position: relative;
+	overflow: hidden;
+	@media (max-width:1530px) {
+		margin-top: 100px;
+	}
+	@media (max-width:970px) {
+		flex-direction: column-reverse;
+		margin-top: 80px;
+		padding: 30px;
+	}
+}
+
+.final .image {
+	height: 500px;
+	margin-right: 50px;
+	z-index: 2;
+	@media (max-width:1350px) {
+		height: 350px;
+	}
+	@media (max-width:568px) {
+		height: 200px !important;
+		margin-right: 0px;
+	}
+	@media (max-width:970px) {
+		height: 250px;
+	}
+}
+
+.final .titulo {
+	color: mintcream;
+}
+
+.final .paragrafo {
+	color: mintcream;
+	font-size: 0.9rem;
+}
+
+.final .background {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 150%;
+	z-index: 0;
+}
+
+.licitta {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: row;
+	margin-top: 200px;
+	@media (max-width:1530px) {
+		margin-top: 100px;
+	}
+	@media (max-width:970px) {
+		flex-direction: column-reverse;
+		padding: 30px;
+		margin-top: 170px;
+	}
+}
+
+.licitta .image {
+	height: 500px;
+	@media (max-width:1350px) {
+		height: 350px;
+	}
+	@media (max-width:970px) {
+		height: 250px;
+	}
+	@media (max-width:568px) {
+		height: 180px;
+	}
+}
+
+/* ---------- Header transparente -> ciano com fade ---------- */
+
